@@ -1,0 +1,1194 @@
+{
+    "InvoiceSummary": {
+        "AWSServiceCharges": "521.41",
+        "Charges": "490.97",
+        "DiscountSPP": "15.79",
+        "DiscountBundled": "1.19",
+        "Credits": "0.00",
+        "Tax": "47.42",
+        "TotalAmount": "521.41"
+    },
+    "ConsolidatedBill": [
+        {
+            "ServiceName": "AWS Secrets Manager",
+            "Charges": "0.01",
+            "DiscountSPP": "0.01",
+            "VAT **": "0.00",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "0.00"
+        },
+        {
+            "ServiceName": "Amazon Simple Storage Service",
+            "Charges": "2.10",
+            "DiscountSPP": "0.10",
+            "VAT **": "0.20",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "2.20"
+        },
+        {
+            "ServiceName": "AWS Lambda",
+            "Charges": "0.00",
+            "DiscountSPP": "0.00",
+            "VAT **": "0.00",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "0.00"
+        },
+        {
+            "ServiceName": "AWS Glue",
+            "Charges": "2.64",
+            "DiscountSPP": "0.08",
+            "VAT **": "0.26",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "2.82"
+        },
+        {
+            "ServiceName": "AWS Key Management Service",
+            "Charges": "18.94",
+            "DiscountSPP": "0.59",
+            "VAT **": "1.83",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "20.18"
+        },
+        {
+            "ServiceName": "AWS Data Transfer",
+            "Charges": "0.01",
+            "DiscountSPP": "0.01",
+            "VAT **": "0.00",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "0.00"
+        },
+        {
+            "ServiceName": "Amazon QuickSight",
+            "Charges": "31.56",
+            "DiscountSPP": "0.91",
+            "VAT **": "2.95",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "32.41"
+        },
+        {
+            "ServiceName": "AWS Backup",
+            "Charges": "0.06",
+            "DiscountSPP": "0.01",
+            "VAT **": "0.01",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "0.06"
+        },
+        {
+            "ServiceName": "Amazon Simple Notification Service",
+            "Charges": "0.00",
+            "DiscountSPP": "0.00",
+            "VAT **": "0.00",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "0.00"
+        },
+        {
+            "ServiceName": "AmazonCloudWatch",
+            "Charges": "0.00",
+            "DiscountSPP": "0.00",
+            "VAT **": "0.00",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "0.00"
+        },
+        {
+            "ServiceName": "Amazon DynamoDB",
+            "Charges": "0.00",
+            "DiscountSPP": "0.00",
+            "VAT **": "0.00",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "0.00"
+        },
+        {
+            "ServiceName": "AWS Step Functions",
+            "Charges": "0.00",
+            "DiscountSPP": "0.00",
+            "VAT **": "0.00",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "0.00"
+        },
+        {
+            "ServiceName": "Amazon Simple Queue Service",
+            "Charges": "0.00",
+            "DiscountSPP": "0.00",
+            "VAT **": "0.00",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "0.00"
+        },
+        {
+            "ServiceName": "AWS CloudTrail",
+            "Charges": "0.00",
+            "DiscountSPP": "0.00",
+            "VAT **": "0.00",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "0.00"
+        },
+        {
+            "ServiceName": "AWS Config",
+            "Charges": "9.60",
+            "DiscountSPP": "0.27",
+            "VAT **": "0.94",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "10.27"
+        },
+        {
+            "ServiceName": "Amazon Macie",
+            "Charges": "0.51",
+            "DiscountSPP": "0.01",
+            "VAT **": "0.05",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "0.55"
+        },
+        {
+            "ServiceName": "Amazon Virtual Private Cloud",
+            "Charges": "278.27",
+            "DiscountSPP": "8.35",
+            "VAT **": "26.99",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "296.91"
+        },
+        {
+            "ServiceName": "CloudWatch Events",
+            "Charges": "0.00",
+            "DiscountSPP": "0.00",
+            "VAT **": "0.00",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "0.00"
+        },
+        {
+            "ServiceName": "Amazon Elastic Compute Cloud",
+            "Charges": "116.27",
+            "DiscountSPP": "3.52",
+            "VAT **": "11.28",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "124.03"
+        },
+        {
+            "ServiceName": "AWS Security Hub",
+            "Charges": "6.32",
+            "DiscountSPP": "0.21",
+            "VAT **": "0.61",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "6.72"
+        },
+        {
+            "ServiceName": "Amazon Athena",
+            "Charges": "0.38",
+            "DiscountSPP": "0.01",
+            "VAT **": "0.04",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "0.41"
+        },
+        {
+            "ServiceName": "AWS Service Catalog",
+            "Charges": "24.30",
+            "DiscountSPP": "1.71",
+            "VAT **": "2.26",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "24.85"
+        },
+        {
+            "ServiceName": "Amazon Location Service",
+            "Charges": "0.00",
+            "DiscountSPP": "0.00",
+            "VAT **": "0.00",
+            "EstimatedUSSalesTax": "0.00",
+            "TotalAmount": "0.00"
+        }
+    ],
+    "LinkedAccount": [
+        {
+            "AccountID": "837584451165",
+            "AccountName": "Renozone",
+            "Charges": "27.51",
+            "DiscountSPP": "1.93",
+            "Credits": "0.00",
+            "VAT **": "2.55",
+            "TotalAmount": "28.13",
+            "Details": [
+                {
+                    "ServiceName": "Amazon Elastic Compute Cloud",
+                    "Charges": "1.20",
+                    "DiscountSPP": "0.08",
+                    "VAT **": "0.11",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "1.23"
+                },
+                {
+                    "ServiceName": "AWS Data Transfer",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Key Management Service",
+                    "Charges": "0.99",
+                    "DiscountSPP": "0.06",
+                    "VAT **": "0.09",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "1.02"
+                },
+                {
+                    "ServiceName": "AmazonCloudWatch",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Queue Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Storage Service",
+                    "Charges": "0.02",
+                    "DiscountSPP": "0.01",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.01"
+                },
+                {
+                    "ServiceName": "AWS CloudTrail",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Service Catalog",
+                    "Charges": "24.30",
+                    "DiscountSPP": "1.71",
+                    "VAT **": "2.26",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "24.85"
+                },
+                {
+                    "ServiceName": "Amazon Simple Notification Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Glue",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Security Hub",
+                    "Charges": "0.99",
+                    "DiscountSPP": "0.06",
+                    "VAT **": "0.09",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "1.02"
+                },
+                {
+                    "ServiceName": "Amazon Location Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Secrets Manager",
+                    "Charges": "0.01",
+                    "DiscountSPP": "0.01",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                }
+            ]
+        },
+        {
+            "AccountID": "830267014299",
+            "AccountName": "Dwh01",
+            "Charges": "35.74",
+            "DiscountSPP": "1.03",
+            "Credits": "0.00",
+            "VAT **": "3.36",
+            "TotalAmount": "36.88",
+            "Details": [
+                {
+                    "ServiceName": "Amazon Athena",
+                    "Charges": "0.38",
+                    "DiscountSPP": "0.01",
+                    "VAT **": "0.04",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.41"
+                },
+                {
+                    "ServiceName": "Amazon Macie",
+                    "Charges": "0.51",
+                    "DiscountSPP": "0.01",
+                    "VAT **": "0.05",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.55"
+                },
+                {
+                    "ServiceName": "AWS Glue",
+                    "Charges": "2.64",
+                    "DiscountSPP": "0.08",
+                    "VAT **": "0.26",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "2.82"
+                },
+                {
+                    "ServiceName": "AmazonCloudWatch",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Notification Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon QuickSight",
+                    "Charges": "31.56",
+                    "DiscountSPP": "0.91",
+                    "VAT **": "2.95",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "32.41"
+                },
+                {
+                    "ServiceName": "AWS Secrets Manager",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "CloudWatch Events",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Queue Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Config",
+                    "Charges": "0.30",
+                    "DiscountSPP": "0.01",
+                    "VAT **": "0.03",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.32"
+                },
+                {
+                    "ServiceName": "AWS Lambda",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Key Management Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Location Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Data Transfer",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Storage Service",
+                    "Charges": "0.35",
+                    "DiscountSPP": "0.01",
+                    "VAT **": "0.03",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.37"
+                },
+                {
+                    "ServiceName": "AWS Step Functions",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS CloudTrail",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                }
+            ]
+        },
+        {
+            "AccountID": "028780381391",
+            "AccountName": "Log Archive",
+            "Charges": "4.97",
+            "DiscountSPP": "0.15",
+            "Credits": "0.00",
+            "VAT **": "0.49",
+            "TotalAmount": "5.31",
+            "Details": [
+                {
+                    "ServiceName": "AWS Glue",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Config",
+                    "Charges": "0.27",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.03",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.30"
+                },
+                {
+                    "ServiceName": "AWS CloudTrail",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Storage Service",
+                    "Charges": "1.69",
+                    "DiscountSPP": "0.05",
+                    "VAT **": "0.17",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "1.81"
+                },
+                {
+                    "ServiceName": "AWS Secrets Manager",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Queue Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Data Transfer",
+                    "Charges": "0.01",
+                    "DiscountSPP": "0.01",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Notification Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Key Management Service",
+                    "Charges": "3.00",
+                    "DiscountSPP": "0.09",
+                    "VAT **": "0.29",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "3.20"
+                },
+                {
+                    "ServiceName": "Amazon Location Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                }
+            ]
+        },
+        {
+            "AccountID": "003372206146",
+            "AccountName": "Dwh02",
+            "Charges": "15.63",
+            "DiscountSPP": "0.47",
+            "Credits": "0.00",
+            "VAT **": "1.51",
+            "TotalAmount": "16.67",
+            "Details": [
+                {
+                    "ServiceName": "AWS Security Hub",
+                    "Charges": "0.99",
+                    "DiscountSPP": "0.03",
+                    "VAT **": "0.10",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "1.06"
+                },
+                {
+                    "ServiceName": "AWS Secrets Manager",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Queue Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Elastic Compute Cloud",
+                    "Charges": "11.63",
+                    "DiscountSPP": "0.34",
+                    "VAT **": "1.12",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "12.41"
+                },
+                {
+                    "ServiceName": "AWS Key Management Service",
+                    "Charges": "3.00",
+                    "DiscountSPP": "0.09",
+                    "VAT **": "0.29",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "3.20"
+                },
+                {
+                    "ServiceName": "Amazon Location Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS CloudTrail",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Notification Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AmazonCloudWatch",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Data Transfer",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Storage Service",
+                    "Charges": "0.01",
+                    "DiscountSPP": "0.01",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Glue",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                }
+            ]
+        },
+        {
+            "AccountID": "547747691827",
+            "AccountName": "Dev02",
+            "Charges": "3.93",
+            "DiscountSPP": "0.12",
+            "Credits": "0.00",
+            "VAT **": "0.38",
+            "TotalAmount": "4.19",
+            "Details": [
+                {
+                    "ServiceName": "AWS Secrets Manager",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Glue",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Queue Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Location Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Key Management Service",
+                    "Charges": "3.00",
+                    "DiscountSPP": "0.09",
+                    "VAT **": "0.29",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "3.20"
+                },
+                {
+                    "ServiceName": "AWS Security Hub",
+                    "Charges": "0.93",
+                    "DiscountSPP": "0.03",
+                    "VAT **": "0.09",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.99"
+                },
+                {
+                    "ServiceName": "AWS Data Transfer",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Storage Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS CloudTrail",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Notification Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                }
+            ]
+        },
+        {
+            "AccountID": "327222498848",
+            "AccountName": "Dev01",
+            "Charges": "0.01",
+            "DiscountSPP": "0.01",
+            "Credits": "0.00",
+            "VAT **": "0.00",
+            "TotalAmount": "0.00",
+            "Details": [
+                {
+                    "ServiceName": "Amazon Location Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Secrets Manager",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS CloudTrail",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Queue Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Data Transfer",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Notification Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Glue",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Key Management Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Storage Service",
+                    "Charges": "0.01",
+                    "DiscountSPP": "0.01",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                }
+            ]
+        },
+        {
+            "AccountID": "788207640543",
+            "AccountName": "AFT-Management",
+            "Charges": "399.64",
+            "DiscountSPP": "11.98",
+            "Credits": "0.00",
+            "VAT **": "38.79",
+            "TotalAmount": "426.45",
+            "Details": [
+                {
+                    "ServiceName": "Amazon Location Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Backup",
+                    "Charges": "0.06",
+                    "DiscountSPP": "0.01",
+                    "VAT **": "0.01",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.06"
+                },
+                {
+                    "ServiceName": "AWS Lambda",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon DynamoDB",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Elastic Compute Cloud",
+                    "Charges": "103.44",
+                    "DiscountSPP": "3.10",
+                    "VAT **": "10.05",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "110.39"
+                },
+                {
+                    "ServiceName": "AmazonCloudWatch",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Queue Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Config",
+                    "Charges": "8.92",
+                    "DiscountSPP": "0.26",
+                    "VAT **": "0.87",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "9.53"
+                },
+                {
+                    "ServiceName": "AWS Secrets Manager",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Virtual Private Cloud",
+                    "Charges": "278.27",
+                    "DiscountSPP": "8.35",
+                    "VAT **": "26.99",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "296.91"
+                },
+                {
+                    "ServiceName": "Amazon Simple Notification Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Glue",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS CloudTrail",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Storage Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Key Management Service",
+                    "Charges": "8.95",
+                    "DiscountSPP": "0.26",
+                    "VAT **": "0.87",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "9.56"
+                },
+                {
+                    "ServiceName": "AWS Data Transfer",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                }
+            ]
+        },
+        {
+            "AccountID": "662164189208",
+            "AccountName": "Sandbox01",
+            "Charges": "2.64",
+            "DiscountSPP": "0.08",
+            "Credits": "0.00",
+            "VAT **": "0.25",
+            "TotalAmount": "2.81",
+            "Details": [
+                {
+                    "ServiceName": "AWS Security Hub",
+                    "Charges": "2.61",
+                    "DiscountSPP": "0.07",
+                    "VAT **": "0.25",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "2.79"
+                },
+                {
+                    "ServiceName": "AWS Secrets Manager",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AmazonCloudWatch",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Key Management Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Lambda",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Glue",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS CloudTrail",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Location Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Storage Service",
+                    "Charges": "0.01",
+                    "DiscountSPP": "0.01",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Data Transfer",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Queue Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Notification Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Config",
+                    "Charges": "0.02",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.02"
+                }
+            ]
+        },
+        {
+            "AccountID": "026140840370",
+            "AccountName": "Security Account",
+            "Charges": "0.90",
+            "DiscountSPP": "0.02",
+            "Credits": "0.00",
+            "VAT **": "0.09",
+            "TotalAmount": "0.97",
+            "Details": [
+                {
+                    "ServiceName": "AWS Data Transfer",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Security Hub",
+                    "Charges": "0.80",
+                    "DiscountSPP": "0.02",
+                    "VAT **": "0.08",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.86"
+                },
+                {
+                    "ServiceName": "AWS CloudTrail",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AmazonCloudWatch",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Glue",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Secrets Manager",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Storage Service",
+                    "Charges": "0.01",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.01"
+                },
+                {
+                    "ServiceName": "AWS Key Management Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "AWS Config",
+                    "Charges": "0.09",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.01",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.10"
+                },
+                {
+                    "ServiceName": "Amazon Simple Notification Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Location Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                },
+                {
+                    "ServiceName": "Amazon Simple Queue Service",
+                    "Charges": "0.00",
+                    "DiscountSPP": "0.00",
+                    "VAT **": "0.00",
+                    "EstimatedUSSalesTax": "0.00",
+                    "TotalAmount": "0.00"
+                }
+            ]
+        }
+    ]
+}
